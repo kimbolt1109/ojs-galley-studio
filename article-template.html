@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>$title$</title>
+<style>@page{size:A4;margin:17mm}body{font:11pt 'Segoe UI',sans-serif;color:#142630}
+h1{font-size:20pt}p{line-height:1.4}main{max-width:100%}
+@media print{main{column-count:2;column-gap:9mm}}
+table{width:100%;table-layout:fixed;border-collapse:collapse;break-inside:avoid}
+td,th{padding:5pt 3pt;border-bottom:1px solid #afbdc3;overflow-wrap:anywhere}
+img{max-width:100%}figure{break-inside:avoid;margin-left:0}</style></head>
+<body><header><h1>$title$</h1><p>$for(author)$$author$$sep$, $endfor$</p></header>
+<main>$body$</main></body></html>

@@ -57,7 +57,7 @@ def main():
         html_args += ["--template=" + str(args.template)]
     html_args += ["-o", str(out / (stem + ".html"))]
     run(html_args, out)
-    run([args.pandoc, str(args.docx), "-t", "jats_publishing", "--standalone",
+    run([args.pandoc, str(args.docx), "-t", "jats_publishing", "--standalone", "--wrap=none",
          "--extract-media=assets", "--metadata-file=" + str(out / "jats.json"),
          "-o", str(out / (stem + ".xml"))], out)
 
